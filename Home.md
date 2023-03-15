@@ -17,7 +17,7 @@ Windows PowerShell module for automating Plex Media Server updates when running 
 ## Authors
 * **m1lkman** - [m1lkman](https://github.com/m1lkman)
 * **evansconforti** - *Initial work on Plex Forums* - [Plex Service Updater](https://forums.plex.tv/t/utility-plex-service-updater/88636)
-See also the list of [contributors](https://github.com/your/project/contributors) who participated in this project.
+See also the list of [contributors](https://github.com/m1lkman/Update-PlexMediaServer/contributors) who participated in this project.
 ## License
 This script is free to use or edit, and should be used at your own risk!
 ## Acknowledgments

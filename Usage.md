@@ -68,6 +68,7 @@ Update-PlexMediaServer -EmailNotify -SmtpTo Someone@gmail.com -SmtpFrom Someone@
 #Slack channel notification:
 ```
 Update-PlexMediaPlayer -SlackNotify -SlackChannel '#ChannelName' -SlackToken <Slack OAuth Token>
+```
 
 ### Exit Codes
 Beyond the typical success and failure codes the following additional exit codes will output.

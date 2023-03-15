@@ -1,4 +1,4 @@
-### Get-PlexToken cmdlet for generating a plex Authentication Token
+# Get-PlexToken cmdlet for generating a plex Authentication Token
 Generate a Plex Authentication token so you don't have to save your credentials in your scripts or scheduled tasks. This cmdlet will prompt for credentials when running interactively.
 
 ## Syntax

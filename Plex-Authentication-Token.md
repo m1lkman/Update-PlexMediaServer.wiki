@@ -1,5 +1,5 @@
 ### Generate New Plex Authentication Token (Get-PlexToken)
-Get Plex Authentication token so you don't have to save your credentials in your scripts or scheduled tasks (will prompt if either value is missing when running interactively):
+Generate a Plex Authentication token so you don't have to save your credentials in your scripts or scheduled tasks. This cmdlet will prompt for credentials when running interactively.
 
 Syntax
 ```
@@ -8,7 +8,7 @@ Get-PlexToken [[-PlexLogin] <string>] [[-PlexPassword] <string>] [-Plex2FA] [-Pa
 Get-PlexToken [[-Credential] <pscredential>] [-Plex2FA] [-PassThru] [<CommonParameters>]
 ```
 
-Generate Plex Token with Plex.tv Email or ID and passord
+Generate Plex Token with Plex.tv Email or ID and password
 ```
 Get-PlexToken -PlexLogin <Email/ID> -PlexPassword <Password>
 ```

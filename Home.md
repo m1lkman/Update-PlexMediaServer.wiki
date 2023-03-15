@@ -14,7 +14,7 @@ Windows PowerShell module for automating Plex Media Server updates when running 
   * 1.2.1 or later for PMS windows-x86_64 builds
 
 ## Authors
-* **m1lk_man** - *Copied to GitHub* - [m1lkman](https://github.com/m1lkman)
+* **m1lkman** - [m1lkman](https://github.com/m1lkman)
 * **evansconforti** - *Initial work on Plex Forums* - [Plex Service Updater](https://forums.plex.tv/discussion/136596/utility-plex-service-updater/p1)
 See also the list of [contributors](https://github.com/your/project/contributors) who participated in this project.
 ## License

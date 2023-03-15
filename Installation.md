@@ -10,3 +10,8 @@ git clone https://github.com/m1lkman/Update-PlexMediaServer.git
 Import-Module Update-PlexMediaServer
 ```
 (This module is not signed, so you need to change the PowerShell execution policy to unrestricted.)
+
+### Updating
+
+
+### Uninstalling

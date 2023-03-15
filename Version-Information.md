@@ -1,7 +1,7 @@
 ### v2.0.7 2023.3.13 (Updates by m1lkman)
   * Updated Get-PlexToken function to support current Plex OAuth API including Two-Factor Authentication support
   * Incorporated support for `-Plex2FA` parameter for interactive execution
-  * Added Exit codes based on results of script (See Exit codes section)
+  * Added Exit codes based on results of script (See [Exit codes](Update-PlexMediaServer))
   * Added `-NotifySuccess` parameter to provide a specific exit code (10) on successful installation of an update
   * More consistent and improved error handling
   * cleaned up parameter sets

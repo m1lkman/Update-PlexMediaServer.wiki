@@ -79,3 +79,18 @@ Beyond the typical success and failure codes the following additional exit codes
   * 6 if update was deferred due to server having active sessions
   * 7 if update is available (requires -ReportOnly parameter)
   * 10 if new file was downloaded/installed (requires -NotifySuccess Paremeter)
+
+### Q&A
+
+* Q: How do you check the current PowerShell execution policy?
+* A: Open PowerShell as an Administrator, and run the following command: Get-ExecutionPolicy -Scope CurrentUser
+* Q: How do you set the current users PowerShell execution policy?
+* A: Open PowerShell as an Administrator, and run the following command: Set-ExecutionPolicy -Scope CurrentUser Unrestricted
+* Q: How do you install this module?
+* A: Create a folder called Update-PlexMediaServer in the %ProgramFiles%\WindowsPowerShell\Modules directory, copy the module Update-PlexMediaServer.psm1 into the %ProgramFiles%\WindowsPowerShell\Modules\Update-PlexMediaServer directory, and then run `Immport-Module .\Update-PlexMediaServer`.
+* Q: How do I uninstall this module?
+* A: Run `Remove-Module Update-PlexMedaiServer` and then delete the folder and it's contents you created.
+* Q: How do I get a Plex authentication token? (I don't trust your Get-PlexToken code)
+* A: Follow Plex's Support Article [Finding an authentication token / X-Plex-Token](https://support.plex.tv/articles/204059436-finding-an-authentication-token-x-plex-token/).
+* Q: How often will you update the module?
+* A: That is entirely up to you! Create some issues or fork and fix/add what you need.

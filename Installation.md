@@ -20,7 +20,8 @@ Execute the following command from an elevated (run as Administrator) Powershell
 Import-Module Update-PlexMediaServer
 ```
 
-Note: This module is not signed, so you need to change the PowerShell execution policy to unrestricted.
+Note: This module is not signed, you will need to set your PowerShell execution policy to bypass. (see [Set-ExecutionPolicy](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.security/set-executionpolicy?view=powershell-7.3))
+
 # Updating
 
 1. Download the updated module using the preferred Option above.

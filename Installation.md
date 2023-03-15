@@ -23,5 +23,17 @@ Note: This module is not signed, so you need to change the PowerShell execution 
 
 ## Updating
 
+1. Download the updated module using the preferred Option above.
+2. Execute the following commands from an elevated (run as Administrator) Powershell.:
+```
+Remove-Module Update-PlexMediaServer
+Import-Module Update-PlexMediaServer
+```
 
 ## Uninstalling
+### Remove the module
+Execute the following command from an elevated (run as Administrator) Powershell. (More Info [Install-Module](https://learn.microsoft.com/en-us/powershell/module/powershellget/install-module)):
+```
+Remove-Module Update-PlexMediaServer
+```
+### Delete the Module folder created above. 

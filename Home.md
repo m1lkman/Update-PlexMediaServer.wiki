@@ -12,3 +12,16 @@ Windows PowerShell module for automating Plex Media Server updates when running 
   Cjmurph's [Plex Media Server Service Wrapper](https://github.com/cjmurph/PmsService)
   * 1.0.3 or later for PMS windows-x86 builds
   * 1.2.1 or later for PMS windows-x86_64 builds
+
+## Authors
+* **m1lk_man** - *Copied to GitHub* - [m1lkman](https://github.com/m1lkman)
+* **evansconforti** - *Initial work on Plex Forums* - [Plex Service Updater](https://forums.plex.tv/discussion/136596/utility-plex-service-updater/p1)
+See also the list of [contributors](https://github.com/your/project/contributors) who participated in this project.
+## License
+This script is free to use or edit, and should be used at your own risk!
+## Acknowledgments
+* [evanscnforti](https://forums.plex.tv/profile/discussions/evansconforti) from Plex Forums for initial code
+* cjmurph for creating [Plex Media Server Service Wrapper (PMS as a Service)](https://github.com/cjmurph/PmsService)
+* mrworf for inspiring most of v2.0 updates with his excellent bash based update script for Linux [plexupdate](https://github.com/mrworf/plexupdate)
+* WahlNetwork for [Post-ToSlack Module](https://github.com/WahlNetwork/powershell-scripts/blob/master/Slack/Post-ToSlack.ps1)
+* [The Plex Team](https://plex.tv/)

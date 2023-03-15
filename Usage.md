@@ -1,389 +1,429 @@
-### Parameters
+## Parameters
 All parameters can be specified either at the command-line or set in the Parameters section of script file itself if you prefer. Edit at your own risk. See examples below for use cases. Use Get-Help cmdlet for details about parameters and usage.
 
 ### -AttachLog
 ```yaml
-    Required?                    false
-    Position?                    Named
-    Accept pipeline input?       false
-    Parameter set name           2FA, Silent, Passive, LogFile, EmailNotify
-    Aliases                      None
-    Dynamic?                     false
-    Accept wildcard characters?  false
+Type: Switch
+Parameter Sets: 2FA, Silent, Passive, LogFile, EmailNotify
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
 ### -Build <string>
 Forces Plex Media Server Build Architecture. If omitted, Build Architecture is that of the currently installed Plex Media Server Build.
 ```yaml
-    Required?                    false
-    Position?                    Named
-    Accept pipeline input?       false
-    Parameter set name           (All)
-    Aliases                      None
-    Dynamic?                     false
-    Accept wildcard characters?  false
+Type: String
+Parameter Sets: (All)
+Accepted Values: windows-x86, windows-x86_64
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
 ### -Confirm
 ```yaml
-    Required?                    false
-    Position?                    Named
-    Accept pipeline input?       false
-    Parameter set name           (All)
-    Aliases                      cf
-    Dynamic?                     false
-    Accept wildcard characters?  false
+Type: Switch
+Parameter Sets: (All)
+Aliases: cf
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
 ### -Credential <pscredential>
 ```yaml
-    Required?                    false
-    Position?                    0
-    Accept pipeline input?       false
-    Parameter set name           SlackNotify, EmailNotify, NotifySuccess, ReportOnly, Force, Silent, Passive, CredAuth
-    Aliases                      None
-    Dynamic?                     false
-    Accept wildcard characters?  false
+Type: Switch
+Parameter Sets: SlackNotify, EmailNotify, NotifySuccess, ReportOnly, Force, Silent, Passive, CredAuth
+
+Required: False
+Position: 0
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
-###-DisablePlexPass
+### -DisablePlexPass
 Disables PlexPass(Beta) Updates
 ```yaml
-    Required?                    false
-    Position?                    Named
-    Accept pipeline input?       false
-    Parameter set name           (All)
-    Aliases                      None
-    Dynamic?                     false
-    Accept wildcard characters?  false
+Type: Switch
+Parameter Sets: (All)
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
 ### -EmailIsBodyHtml
 ```yaml
-    Required?                    false
-    Position?                    Named
-    Accept pipeline input?       false
-    Parameter set name           2FA, Silent, Passive, EmailNotify
-    Aliases                      None
-    Dynamic?                     false
-    Accept wildcard characters?  false
+Type: Switch
+Parameter Sets: 2FA, Silent, Passive, EmailNotify
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
 ### -EmailNotify
 ```yaml
-    Required?                    false
-    Position?                    Named
-    Accept pipeline input?       false
-    Parameter set name           2FA, Silent, Passive, EmailNotify
-    Aliases                      None
-    Dynamic?                     false
-    Accept wildcard characters?  false
+Type: Switch
+Parameter Sets: 2FA, Silent, Passive, EmailNotify
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
 ### -EnableSSL
 ```yaml
-    Required?                    false
-    Position?                    Named
-    Accept pipeline input?       false
-    Parameter set name           2FA, Silent, Passive, EmailNotify
-    Aliases                      None
-    Dynamic?                     false
-    Accept wildcard characters?  false
+Type: Switch
+Parameter Sets: 2FA, Silent, Passive, EmailNotify
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
 ### -Force
 ```yaml
-    Required?                    false
-    Position?                    Named
-    Accept pipeline input?       false
-    Parameter set name           SlackNotify, EmailNotify, 2FA, Silent, Passive, TextAuth, CredAuth, TokenAuth, ServerAuth, Force
-    Aliases                      None
-    Dynamic?                     false
-    Accept wildcard characters?  false
+Type: Switch
+Parameter Sets: SlackNotify, EmailNotify, 2FA, Silent, Passive, TextAuth, CredAuth, TokenAuth, ServerAuth, Force
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
 ### -IncludeLog
 ```yaml
-    Required?                    false
-    Position?                    Named
-    Accept pipeline input?       false
-    Parameter set name           2FA, Silent, Passive, LogFile, EmailNotify
-    Aliases                      None
-    Dynamic?                     false
-    Accept wildcard characters?  false
+Type: Switch
+Parameter Sets: 2FA, Silent, Passive, LogFile, EmailNotify
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
 ### -LogFile <string>
 Enter Log File path, default is PSScriptRoot\Update-PlexMediaServer.log
 ```yaml
-    Required?                    false
-    Position?                    Named
-    Accept pipeline input?       true (ByPropertyName)
-    Parameter set name           (All)
-    Aliases                      None
-    Dynamic?                     false
-    Accept wildcard characters?  false
+Type: String
+Parameter Sets: (All)
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: true (ByPropertyName)
+Accept wildcard characters: False
 ```
 
 ### -NotifySuccess
 ```yaml
-    Required?                    false
-    Position?                    Named
-    Accept pipeline input?       false
-    Parameter set name           SlackNotify, EmailNotify, 2FA, Silent, Passive, TextAuth, CredAuth, TokenAuth, ServerAuth, 
-    NotifySuccess
-    Aliases                      None
-    Dynamic?                     false
-    Accept wildcard characters?  false
+Type: Switch
+Parameter Sets: SlackNotify, EmailNotify, 2FA, Silent, Passive, TextAuth, CredAuth, TokenAuth, ServerAuth, NotifySuccess
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
 ### -Passive
 Displays minimal UI with no prompts
 ```yaml
-    Required?                    true
-    Position?                    Named
-    Accept pipeline input?       false
-    Parameter set name           Passive
-    Aliases                      None
-    Dynamic?                     false
-    Accept wildcard characters?  false
+Type: Switch
+Parameter Sets: Passive
+
+Required: True
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
+
 ### -Plex2FA
 Enables Plex Two-Factor auth code support
 ```yaml
-    Required?                    false
-    Position?                    Named
-    Accept pipeline input?       false
-    Parameter set name           2FA
-    Aliases                      None
-    Dynamic?                     false
-    Accept wildcard characters?  false
+Type: Switch
+Parameter Sets: 2FA
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
 ### -PlexLogin <string>
 Enter Plex.tv Email or ID
 ```yaml
-    Required?                    true
-    Position?                    0
-    Accept pipeline input?       true (ByPropertyName)
-    Parameter set name           TextAuth
-    Aliases                      PlexID
-    Dynamic?                     false
-    Accept wildcard characters?  false
+Type: String
+Parameter Sets: TextAuth
+Accepted Aliases: PlexID
+
+Required: True
+Position: 0
+Default value: None
+Accept pipeline input: true (ByPropertyName)
+Accept wildcard characters: False
 ```
 
-###-PlexPassword <string>
+### -PlexPassword <string>
 ```yaml
-    Required?                    false
-    Position?                    1
-    Accept pipeline input?       false
-    Parameter set name           SlackNotify, EmailNotify, NotifySuccess, ReportOnly, Force, Silent, Passive, TextAuth
-    Aliases                      None
-    Dynamic?                     false
-    Accept wildcard characters?  false
+Type: String
+Parameter Sets: SlackNotify, EmailNotify, NotifySuccess, ReportOnly, Force, Silent, Passive, TextAuth
+
+Required: True
+Position: 1
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
 ### -PlexServerHostName <string>
 Plex Media Server Hostname for Plex Web Checks. Bypasses detecting hostname using public IP reverse dns lookup.
 ```yaml
-    Required?                    false
-    Position?                    Named
-    Accept pipeline input?       true (ByPropertyName)
-    Parameter set name           (All)
-    Aliases                      None
-    Dynamic?                     false
-    Accept wildcard characters?  false
+Type: String
+Parameter Sets: (All)
+
+Required: True
+Position: Named
+Default value: None
+Accept pipeline input: true (ByPropertyName)
+Accept wildcard characters: False
 ```
 
 ### -PlexServerPort <int>
 Enter non-standard Plex Media Server Port, default is 32400
 ```yaml
-    Required?                    false
-    Position?                    Named
-    Accept pipeline input?       true (ByPropertyName)
-    Parameter set name           (All)
-    Aliases                      None
-    Dynamic?                     false
-    Accept wildcard characters?  false
+Type: Integer
+Parameter Sets: (All)
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: true (ByPropertyName)
+Accept wildcard characters: False
 ```
 
 ### -PlexToken <string>
 ```yaml
-    Required?                    false
-    Position?                    0
-    Accept pipeline input?       false
-    Parameter set name           SlackNotify, EmailNotify, NotifySuccess, ReportOnly, Force, Silent, Passive, TokenAuth
-    Aliases                      None
-    Dynamic?                     false
-    Accept wildcard characters?  false
+Type: String
+Parameter Sets: SlackNotify, EmailNotify, NotifySuccess, ReportOnly, Force, Silent, Passive, TokenAuth
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
 ### -ReportOnly
 ```yaml
-    Required?                    false
-    Position?                    Named
-    Accept pipeline input?       false
-    Parameter set name           SlackNotify, EmailNotify, 2FA, Silent, Passive, ReportOnly
-    Aliases                      None
-    Dynamic?                     false
-    Accept wildcard characters?  false
+Type: Switch
+Parameter Sets: SlackNotify, EmailNotify, 2FA, Silent, Passive, ReportOnly
+
+Required: True
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
 ### -Silent
 Display no UI and no prompts
 ```yaml
-    Required?                    true
-    Position?                    Named
-    Accept pipeline input?       false
-    Parameter set name           Silent
-    Aliases                      None
-    Dynamic?                     false
-    Accept wildcard characters?  false
+Type: Switch
+Parameter Sets: Silent
+
+Required: True
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
--SlackChannel <string>
+### -SlackChannel <string>
 ```yaml
-    Required?                    false
-    Position?                    Named
-    Accept pipeline input?       false
-    Parameter set name           2FA, Silent, Passive, SlackNotify
-    Aliases                      None
-    Dynamic?                     false
-    Accept wildcard characters?  false
+Type: String
+Parameter Sets: 2FA, Silent, Passive, SlackNotify
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
 ### -SlackNotify
 ```yaml
-    Required?                    false
-    Position?                    Named
-    Accept pipeline input?       false
-    Parameter set name           2FA, Silent, Passive, SlackNotify
-    Aliases                      None
-    Dynamic?                     false
-    Accept wildcard characters?  false
+Type: String
+Parameter Sets: 2FA, Silent, Passive, SlackNotify
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
 ### -SlackToken <string>
 ```yaml
-    Required?                    false
-    Position?                    Named
-    Accept pipeline input?       false
-    Parameter set name           2FA, Silent, Passive, SlackNotify
-    Aliases                      None
-    Dynamic?                     false
-    Accept wildcard characters?  false
+Type: String
+Parameter Sets: 2FA, Silent, Passive, SlackNotify
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
 ### -SmtpFrom <string>
 ```yaml
-    Required?                    false
-    Position?                    Named
-    Accept pipeline input?       false
-    Parameter set name           2FA, Silent, Passive, EmailNotify
-    Aliases                      None
-    Dynamic?                     false
-    Accept wildcard characters?  false
+Type: String
+Parameter Sets: 2FA, Silent, Passive, SlackNotify
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
 ### -SmtpPassword <string>
 ```yaml
-    Required?                    false
-    Position?                    Named
-    Accept pipeline input?       false
-    Parameter set name           2FA, Silent, Passive, EmailNotify
-    Aliases                      None
-    Dynamic?                     false
-    Accept wildcard characters?  false
+Type: String
+Parameter Sets: 2FA, Silent, Passive, SlackNotify
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
 ### -SmtpPort <int>
 ```yaml
-    Required?                    false
-    Position?                    Named
-    Accept pipeline input?       false
-    Parameter set name           2FA, Silent, Passive, EmailNotify
-    Aliases                      None
-    Dynamic?                     false
-    Accept wildcard characters?  false
+Type: Integer
+Parameter Sets: 2FA, Silent, Passive, SlackNotify
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
 ### -SmtpServer <string>
 ```yaml
-    Required?                    false
-    Position?                    Named
-    Accept pipeline input?       false
-    Parameter set name           2FA, Silent, Passive, EmailNotify
-    Aliases                      None
-    Dynamic?                     false
-    Accept wildcard characters?  false
+Type: String
+Parameter Sets: 2FA, Silent, Passive, SlackNotify
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
 ### -SmtpTo <string>
 ```yaml
-    Required?                    false
-    Position?                    Named
-    Accept pipeline input?       false
-    Parameter set name           2FA, Silent, Passive, EmailNotify
-    Aliases                      None
-    Dynamic?                     false
-    Accept wildcard characters?  false
+Type: String
+Parameter Sets: 2FA, Silent, Passive, SlackNotify
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
 ### -SmtpUser <string>
 ```yaml
-    Required?                    false
-    Position?                    Named
-    Accept pipeline input?       false
-    Parameter set name           2FA, Silent, Passive, EmailNotify
-    Aliases                      None
-    Dynamic?                     false
-    Accept wildcard characters?  false
+Type: String
+Parameter Sets: 2FA, Silent, Passive, SlackNotify
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
 ### -UpdateCleanup <int>
 Enables cleanup of old updates. Set number of Updates to keep in Updates folder.
 ```yaml
-    Required?                    false
-    Position?                    Named
-    Accept pipeline input?       false
-    Parameter set name           (All)
-    Aliases                      None
-    Dynamic?                     false
-    Accept wildcard characters?  false
+Type: Inteeger
+Parameter Sets: (All)
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+
 ```
 
 ### -UseServerToken
 ```yaml
-    Required?                    false
-    Position?                    0
-    Accept pipeline input?       false
-    Parameter set name           SlackNotify, EmailNotify, NotifySuccess, ReportOnly, Force, Silent, Passive, ServerAuth
-    Aliases                      None
-    Dynamic?                     false
-    Accept wildcard characters?  false
+Type: Switch
+Parameter Sets: SlackNotify, EmailNotify, NotifySuccess, ReportOnly, Force, Silent, Passive, ServerAuth
+
+Required: False
+Position: Named
+Default value: 0
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
 ### -UserName <string>
 Specify Windows Username when script is executing in a user context other than Plex Media Server/Plex Media Server Service Wrapper
 ```yaml
-    Required?                    false
-    Position?                    Named
-    Accept pipeline input?       true (ByPropertyName)
-    Parameter set name           (All)
-    Aliases                      None
-    Dynamic?                     false
-    Accept wildcard characters?  false
+Type: String
+Parameter Sets: (All)
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: true (ByPropertyName)
+Accept wildcard characters: False
 ```
 
 ### -WhatIf
 ```yaml
-    Required?                    false
-    Position?                    Named
-    Accept pipeline input?       false
-    Parameter set name           (All)
-    Aliases                      wi
-    Dynamic?                     false
-    Accept wildcard characters?  false
+Type: Switch
+Parameter Sets: (All)
+Accepted Aliases: wi
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+
 ```
 ## Syntax
 ```powershell
@@ -413,7 +453,7 @@ Update-PlexMediaServer [-Plex2FA] [-DisablePlexPass] [-PlexServerPort <int>] [-P
     
 Update-PlexMediaServer [-DisablePlexPass] [-PlexServerPort <int>] [-PlexServerHostName <string>] [-UserName <string>] [-LogFile <string>] [-Build {windows-x86 | windows-x86_64}] [-UpdateCleanup <int>] [-AttachLog] [-IncludeLog] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
-### Examples
+## Examples
 For local interactive default execution using Plex Server Online token (requires Plex Server is logged in and claimed) to authenticate to Plex.tv for updates (will honor Plex Server Update Channel Setting):
 ```powershell
 Update-PlexMediaServer
@@ -467,7 +507,7 @@ Update-PlexMediaServer -EmailNotify -SmtpTo Someone@gmail.com -SmtpFrom Someone@
 Update-PlexMediaPlayer -SlackNotify -SlackChannel '#ChannelName' -SlackToken <Slack OAuth Token>
 ```
 
-### Exit Codes
+## Exit Codes
 Beyond the typical success and failure codes the following additional exit codes will output.
 
   * 0 Success
@@ -477,7 +517,7 @@ Beyond the typical success and failure codes the following additional exit codes
   * 7 if update is available (requires -ReportOnly parameter)
   * 10 if new file was downloaded/installed (requires -NotifySuccess Paremeter)
 
-### Q&A
+## Q&A
 
 * Q: How do you check the current PowerShell execution policy?
 * A: Open PowerShell as an Administrator, and run the following command: Get-ExecutionPolicy -Scope CurrentUser

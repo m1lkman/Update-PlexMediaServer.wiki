@@ -5,6 +5,7 @@
   * Added Exit codes based on results of script (See Exit codes section)
   * Added `-NotifySuccess` parameter to provide a specific exit code (10) on successfully installation of an update
   * More consistant and improved error handling and 
+
 ```v2.0.6 2023.3.11 (Updates by m1lkman)```
   * Fixed Token Regex verification (added - and _)
   * Fixed logic for searching registry for InstallLocation and PlexOnlineToken that were causing issues on systems that have had both x86 and x64 builds installed previously
@@ -13,6 +14,7 @@
   * Added additional logic to uninstall x64 build first before installing x86 build if present
   * Improved exit code matching specifically for x64 installer
   * Other various cleanups, fixes, & improvements
+
 ```v2.0.5 2023.3.10 (Updates by m1lkman)```
   * Added support for windows-x86_64 PMS build. Update-PlexMediaServer will continue to update the currently installed Build unless forced by Build parameter (i.g. `-Build 'windows-x86_64'`)
   * Fix logic to detect active sessions for "in-use" check

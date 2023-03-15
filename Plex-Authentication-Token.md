@@ -1,4 +1,4 @@
-### Generate New Plex Authentication Token with the Get-PlexToken cmdlet.
+### Get-PlexToken cmdlet for generating a plex Authentication Token
 Generate a Plex Authentication token so you don't have to save your credentials in your scripts or scheduled tasks. This cmdlet will prompt for credentials when running interactively.
 
 ## Syntax
@@ -21,6 +21,7 @@ Get-PlexToken -PlexLogin <Email/ID> -PlexPassword <Password> -Plex2FA
 All parameters can be specified either at the command-line or set in the Parameters section of script file itself if you prefer. Edit at your own risk. See examples below for use cases. Use Get-Help cmdlet for details about parameters and usage.
 
 ### -Credential
+PSCredential Object
 ```yaml
 Type: PSCrendtial
 Parameter Sets: PSCredential
@@ -32,6 +33,7 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 ### -PassThru
+Enable passthru
 ```yaml
 Type: Switch
 Parameter Sets: (All)
@@ -44,6 +46,7 @@ Accept wildcard characters: False
 ```
 
 ### -Plex2FA
+Enable support for Plex Two-Factor auth code prompt
 ```yaml
 Type: Switch
 Parameter Sets: (All)
@@ -56,6 +59,7 @@ Accept wildcard characters: False
 ```
 
 ### -PlexLogin
+Plex.tv email or ID
 ```yaml
 Type: Sting
 Parameter Sets: Credential
@@ -68,12 +72,13 @@ Accept wildcard characters: False
 ```
 
 ### -PlexPassword
+Plex.tv Password
 ```yaml
 Type: Sting
 Parameter Sets: Credential
 
 Required: False
-Position: 0
+Position: 1
 Default value: None
 Accept pipeline input: true (ByPropertyName)
 Accept wildcard characters: False

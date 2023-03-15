@@ -3,15 +3,15 @@ Here's the solution I use on my Plex server. I use Windows Task Scheduler to run
 
 In Task Scheduler click on Create Task. Be sure to enable "Run whether user is logged on or not" and check "Run with highest privileges".
 
-<img src="/../ScreenShots/Create%20Task.png"/>
+<img src="https://github.com/m1lkman/Update-PlexMediaServer/blob/ScreenShots/Create%20Task.png">
 
 Configure a new trigger to occur at a time and frequency when it's most likely that none of your users will be using the Plex Server. I use the following options for this example:
 
-<img src="/../ScreenShots/New%20Trigger.png"/>
+<img src="https://github.com/m1lkman/Update-PlexMediaServer/blob/ScreenShots/New%20Trigger.png"/>
 
 When setting up the action use the below to fill in the dialogs.
 
-<img src="/../ScreenShots/New%20Action.png"/>
+<img src="https://github.com/m1lkman/Update-PlexMediaServer/blob/ScreenShots/New%20Action.png"/>
 
 Program/script
 ```

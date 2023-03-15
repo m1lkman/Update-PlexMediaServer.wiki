@@ -68,3 +68,13 @@ Update-PlexMediaServer -EmailNotify -SmtpTo Someone@gmail.com -SmtpFrom Someone@
 #Slack channel notification:
 ```
 Update-PlexMediaPlayer -SlackNotify -SlackChannel '#ChannelName' -SlackToken <Slack OAuth Token>
+
+### Exit Codes
+Beyond the typical success and failure codes the following additional exit codes will output.
+
+  * 0 Success
+  * 1 on error (enable verbose output or check the log for more info)
+  * 4 if download fails
+  * 6 if update was deferred due to server having active sessions
+  * 7 if update is available (requires -ReportOnly parameter)
+  * 10 if new file was downloaded/installed (requires -NotifySuccess Paremeter)

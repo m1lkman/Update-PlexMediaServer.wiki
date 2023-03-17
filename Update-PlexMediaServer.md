@@ -35,15 +35,15 @@ Update-PlexMediaServer -PlexLogin '<PlexLogin/PlexID>'
 ```
 Execute silently using Plex Authentication Token (Use Get-PlexToken to find your token):
 ```powershell
-Update-PlexMediaServer -PlexToken <Token> -Quiet
+Update-PlexMediaServer -PlexToken <Token> -Silane
 ```
-Execute passively using Plex Server Online Authentication Token (requires Plex Server is logged in and Clamied).
+Execute passively using Plex Server Online Authentication Token (requires Plex Server is logged in and Claimed).
 ```powershell
 Update-PlexMediaServer -UseServerToken -Passive
 ```
 or silently check for beta channel (PlexPass) updates using Plex.tv login and password:
 ```powershell
-Update-PlexMediaServer -PlexLogin <Email/ID> -PlexPassword <Password> -Quiet
+Update-PlexMediaServer -PlexLogin <Email/ID> -PlexPassword <Password> -Silent
 ```
 to disable beta channel (PlexPass) updates and cleanup all Updates from the Updates folder except the latest 2:
 ```powershell
